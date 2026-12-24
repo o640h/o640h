@@ -6,7 +6,7 @@ I'm Ollie - a Graduate Software Engineer interested in **Space, Robotics & Auton
 
 ### Technical Skills
 
-**Languages** — Python, TypeScript, C++, Rust
+**Languages** — Python, TypeScript, C++, Rust  
 **Web** — React, Three.js, FastAPI, REST  
 **ML** — PyTorch, Scikit-Learn  
 **Robotics** — ROS 2, Gazebo, cFS  
